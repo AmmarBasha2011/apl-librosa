@@ -1,0 +1,20 @@
+{
+  "name": "librosa",
+  "package": "librosa",
+  "version": "1.0.0",
+  "title": "مكتبة librosa — تحليل الصوت والموسيقى للغة APL",
+  "description": "تحليل الصوت والموسيقى. كلمات عربية للغة APL تلف حزمة librosa.",
+  "entry": "librosa_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "librosa"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "librosa"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-librosa"
+}
